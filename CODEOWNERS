@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @pushansanyal
+/src/backend/database.py @pushansanyal
+/src/backend/routers/auth.py @pushansanyal
+
+# Frontend ownership
+/src/static/ @pushansanyal
